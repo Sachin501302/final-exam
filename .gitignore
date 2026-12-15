@@ -1,0 +1,6 @@
+node_modules/
+.fake
+java_backend/.metadata/
+**/target/
+_extract_docx.ps1
+_assignment.txt
